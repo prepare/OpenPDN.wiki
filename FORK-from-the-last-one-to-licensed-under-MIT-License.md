@@ -1,4 +1,4 @@
-Thank you Paint.net team
+Thank you **paint.net** team
 
 :) 👍 👍 👍 
 
@@ -14,10 +14,9 @@ The main author of this great piece of software, Rick Brewster, decided
 to change the license for all further releases of Paint.NET [1] 
 
 **making this version the last one to licensed under MIT License** 
+
 (with exceptions for Artwork and the GPC library, limiting the whole software to 
 non-commercial distribution, see src/Resources/Files/License.txt).
-
-
 Any further releases include the restrictive clause
 "You may not modify, adapt, rent, lease, loan, sell, or create 
 derivative works based upon the Software or any part thereof."
